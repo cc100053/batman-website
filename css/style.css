@@ -1,0 +1,263 @@
+@charset "utf-8";
+@import url(normalize.css);
+/*外部ファイルを呼び込む*/
+/*normalize.css：リセットCSSの一種。ユーザーエージェントCSSのブラウザ毎の違いをリセットする*/
+
+/*===========================
+基本設定
+============================*/
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "游ゴシック体",YuGothic,"游ゴシック","Yu Gothic",sans-serif;
+    background-image: url(../images/img-background.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: black;
+    background-attachment: fixed;
+}
+
+nav ul{
+    padding-left: 0;
+    list-style: none;
+}
+
+/*ヘッダー*/
+.page-header{
+    background-color: black;
+}
+
+.header_wrapper{
+    width: 960px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.header_logo{
+    width: 200px;
+}
+
+.header_logo h1{
+    margin: 0;
+}
+
+.header_logo img{
+    width: 100%;
+}
+
+.header_nav{
+    width: 50%;
+}
+
+.header_nav ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_nav a{
+    color: #fc001a;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.header_nav a:hover{
+    color: #d1d6c0;
+}
+
+/*フッター*/
+.page-footer{
+    background-color: rgba(0, 0, 0, 75%);
+}
+
+.footer_nav ul{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.footer_nav li{
+    margin: 20px 40px;
+}
+
+.footer_nav a{
+    color: #fc001a;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.footer_nav a:hover{
+    color: #d1d6c0;
+}
+
+.copyright{
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fc001a;
+}
+
+/*===========================
+HOME(index.html)
+============================*/
+
+/*メインビジュアル*/
+.mainvisual img{
+    width: 100%;
+}
+
+/*メインエリア*/
+.main_contents{
+    width: 960px;
+    margin: 40px auto;
+}
+
+.intro_text{
+    margin-bottom: 40px;
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 75%);
+}
+
+.intro_text p{
+    color: #d1d6c0;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+/*バナーエリア*/
+.banner_area{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 75%);
+}
+
+.banner_area section{
+    width: 30%;
+}
+
+.banner_area section a{
+    color: #fc001a; 
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.banner_area section a:hover{
+    color: #d1d6c0;
+}
+
+.banner_area section h2{
+    margin: 6px;
+    font-size: 22px;
+    text-align: center;
+}
+
+.banner_area section img{
+    width: 100%;
+}
+
+.banner_area section a img{
+     transition: 0.5s;
+}
+
+.banner_area section a:hover img{
+    opacity: 75%;    
+}
+
+/*===========================
+セカンドページ全般
+============================*/
+
+/*メインビジュアルSecond*/
+.mainvisual_second{
+    width: 100%;
+    background-color: black;
+    text-align: center;
+}
+
+.mainvisual_second img{
+    width: 960px;
+}
+
+/*メインエリアSecond*/
+.main_contents_second{
+    width: 960px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 75%);
+}
+
+.main_contents_second h2{
+    margin: 20px 0;
+    color: #fc001a;
+    font-size: 58px;
+}
+
+.main_wrapper{
+    margin-top: 80px;
+}
+
+.content_wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+
+.content_text{
+    width: 50%;
+}
+
+.cast .content_text{
+    width: 46%;
+}
+
+.content_text h3{
+    margin: 0;
+    color: #d1d6c0;
+    font-size: 42px;
+}
+
+.cast h3{
+    font-size: 32px;
+    text-align: right;
+}
+
+.content_text p{
+    color: #d1d6c0;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.content_text p.character_name{
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.cast .content_text p.character_name{
+    font-size: 22px;
+    text-align: right;
+}
+
+.content_img{
+    width: 46%;
+}
+
+.cast .content_img{
+    width: 50%;
+}
+
+.content_img img{
+    width: 100%;
+    margin-bottom: 40px;
+}
